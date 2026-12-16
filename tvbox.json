@@ -1,0 +1,21 @@
+{
+  "name": "电影天堂(aa4747)",
+  "sites": [
+    {
+      "key": "dytt_aa4747",
+      "name": "电影天堂",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/chengli13343-alt/tvbox-dytt@main/dytt_spider.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "timeout": 20,
+      "style": { "type": "rect", "ratio": 0.75 },
+      "ext": ""
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "pptv", "mgtv", "wasu", "bilibili"]
+}
